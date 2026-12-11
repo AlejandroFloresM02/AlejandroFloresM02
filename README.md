@@ -61,5 +61,8 @@
   <a href="https://www.credly.com/badges/eac78c1e-79fd-4ba3-a556-dafd5e4a73a2/public_url">
     <img src="https://images.credly.com/size/340x340/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" width="100" alt="Claude Certified Developer – Foundations" />
   </a>
+  <a href="https://www.credly.com/badges/cd0faa8b-c786-4005-95c1-f8ee86d79eb5/public_url">
+    <img src="https://images.credly.com/size/340x340/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" width="100" alt="Claude Certified Architect – Foundations" />
+  </a>
 </p>
 
